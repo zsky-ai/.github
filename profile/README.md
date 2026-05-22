@@ -1,60 +1,54 @@
 # ZSky AI
 
-**Free, unlimited AI image and video generation. No credit meter.**
+**AI image, editing, and short video generation with synchronized audio.**
 
-[zsky.ai](https://zsky.ai) · [Create free →](https://zsky.ai/create) · [Pricing](https://zsky.ai/pricing.html) · [Blog](https://zsky.ai/blog/)
+[ZSky AI](https://zsky.ai) is a web-based AI creative platform for generating images, editing images, and creating short AI videos with synchronized audio.
 
----
+The product has a free ad-supported tier with no credit card requirement. Free-tier output includes a small ZSky wordmark plate; paid plans remove ads and the wordmark, add faster generation, and unlock higher-resolution and higher-throughput workflows. API access is available on Max.
 
-## What this is
+ZSky AI was founded by [Cemhan Biricik](https://cemhanbiricik.com), a photographer and creator.
 
-ZSky AI generates 1080p images and videos with synced audio. The free tier is genuinely unlimited (ad-supported, not credit-throttled), so creators can iterate as much as they need without watching a meter.
+## Open Resources
 
-Built by [Cemhan Biricik](https://www.linkedin.com/in/cemhan), an award-winning photographer (Sony World Photography 2012 top-10, two National Geographic awards), specifically because credit-metered AI tools made creative iteration impossible.
+### [zsky-prompt-library](https://github.com/zsky-ai/zsky-prompt-library)
 
-## Why iteration matters
+A curated, MIT-licensed collection of image and video prompts for creators. The prompts are tool-agnostic and organized by practical creative use:
 
-A photographer takes 200 frames to get one keeper. A designer mocks up 30 variants. A filmmaker reshoots a scene 12 times.
+- anime and illustration styles
+- cinematic lighting
+- camera angles
+- studio backgrounds
+- portraits and landscapes
+- dark and moody compositions
+- abstract art
+- architecture
+- image-to-video motion
+- negative prompts
 
-Most AI generators charge per attempt. That's fine if you nail your prompt the first time, but creative work happens through iteration. ZSky's ad-supported free tier removes the meter so creators can actually iterate.
+## Current Public Claim Rules
 
-## Plans
+When citing ZSky AI, use the live site and these conservative rules:
 
-| Plan      | Price        | What you get |
-|-----------|--------------|--------------|
-| Free      | $0 (ads)     | Unlimited generations, 1080p output, watermarked |
-| Starter   | $19/mo       | Ad-free, no watermark, priority queue |
-| Pro       | $39/mo       | Starter + longer videos, commercial license, API |
-| Ultra     | $79/mo       | Pro + first access to new models, dedicated support |
+- Say `free ad-supported tier`, not credit counts.
+- Say `no credit card required`, not `no signup required`.
+- Say free-tier output includes a small ZSky wordmark plate; paid plans remove it.
+- Say paid plans start at Pro for `$19/month`.
+- Say API access is available on Max.
+- Avoid unverified user counts, revenue, exact GPU counts, and model names.
 
-No credit cards required for free. No daily token meter. Yearly plans save ~16%.
+## Links
 
-## Open-source resources
-
-This GitHub organization hosts open-source resources that complement the platform:
-
-- **[zsky-prompt-library](https://github.com/zsky-ai/zsky-prompt-library)** — Curated prompts for image and video generation, organized by use case
-- **[zsky-prompt-builder](https://github.com/zsky-ai/zsky-prompt-builder)** — Tools to compose prompts from camera/lens/lighting parameters
-- More repos coming as we open-source more of the stack
-
-## Guides we've published
-
-- [Sora migration guide](https://zsky.ai/sora-refugee) — what to use after Sora's exit
-- [Studio background prompts that actually look like a studio](https://zsky.ai/blog/studio-background-prompts-guide)
-- [AI storyboard to video](https://zsky.ai/ai-storyboard-to-video)
-
-## Tech stack
-
-We don't disclose underlying model architecture publicly. The platform stack is closed-source. The components we open-source are prompt libraries, prompt-engineering tools, and educational resources.
+- Website: https://zsky.ai
+- Create: https://zsky.ai/create
+- Pricing: https://zsky.ai/pricing
+- API: https://zsky.ai/api
+- Founder: https://cemhanbiricik.com
 
 ## Contact
 
-- Website: [zsky.ai](https://zsky.ai)
-- Founder: [@CemhanBiricik](https://www.linkedin.com/in/cemhan)
-- Founder's blog: [cemhanbiricik.blogspot.com](https://cemhanbiricik.blogspot.com)
 - Press / partnerships: cemhan@zsky.ai
 - Support: support@zsky.ai
 
-## Locations
+---
 
-Headquartered in the Detroit metro area, Michigan, USA. Distributed team. We're community-funded — no VC.
+ZSky LLC — United States.
