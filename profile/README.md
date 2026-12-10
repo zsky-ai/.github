@@ -4,7 +4,13 @@
 
 [ZSky AI](https://zsky.ai) is a web-based AI creative platform for generating images, editing images, and creating short AI videos with synchronized audio.
 
-The product has a free ad-supported tier with no credit card requirement. Free-tier output includes a small ZSky wordmark plate; paid plans remove ads and the wordmark, add faster generation, and unlock higher-resolution and higher-throughput workflows. API access is available on Max.
+## Make an image or a five-second video in your AI assistant
+
+Connect a free ZSky account and ask for a picture or a five-second HD clip with sound. Try “Make a five-second video of a paper boat sailing across a puddle. Film it from water level so the boat looks enormous.”
+
+[Choose your assistant and connect ZSky](https://zsky.ai/mcp-setup?utm_source=github&utm_medium=profile&utm_campaign=free_in_chat_20261209). In ChatGPT, install ZSky and type `@ZSky` in a new chat. In Claude, add ZSky as a custom connector. For Codex and Claude Code, use the [ZSky plugin](https://github.com/zsky-ai/skills). The guide also includes setup for Grok and [Gemini CLI](https://github.com/zsky-ai/gemini-extension).
+
+Free ZSky accounts require no card. You can make one clip at a time in the shared queue, and free output carries a small ZSky wordmark. The [developer API](https://zsky.ai/api) is a separate paid service.
 
 ZSky AI was founded by [Cemhan Biricik](https://cemhanbiricik.com), a photographer and creator.
 
@@ -29,7 +35,7 @@ A curated, MIT-licensed collection of image and video prompts for creators. The 
 
 When citing ZSky AI, use the live site and these conservative rules:
 
-- Say `free ad-supported tier`, not credit counts.
+- Free ZSky accounts can make images and short videos without a card.
 - Say `no credit card required`, not `no signup required`.
 - Say free-tier output includes a small ZSky wordmark plate; paid plans remove it.
 - Say paid plans start at Pro for `$19/month`.
